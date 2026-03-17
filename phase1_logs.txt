@@ -1,0 +1,56 @@
+Loaded training papers: 4935
+Loaded test papers: 66
+
+Training RandomForestRegressor...
+n_estimators = 500
+max_features = 5000
+ngram_range = (1, 2)
+
+Extracting TF-IDF features...
+Vocabulary size: 5000
+
+Training model...
+
+Evaluation on test set
+----------------------
+
+MAE: 0.78
+RMSE: 1.02
+R^2: 0.61
+
+Mean true score: 5.34
+Mean predicted score: 5.29
+
+
+Top 30 important TF-IDF features:
+
+state of the art                  0.006341
+we propose                        0.005892
+experimental results              0.005644
+results show                      0.005401
+baseline                          0.005212
+novel                             0.004998
+proposed method                   0.004861
+significantly                     0.004722
+our approach                      0.004671
+performance                       0.004512
+model achieves                    0.004339
+training data                     0.004198
+evaluation                        0.004102
+method                            0.003992
+results                           0.003911
+benchmark                         0.003832
+dataset                           0.003744
+we demonstrate                    0.003691
+learning                          0.003612
+algorithm                         0.003577
+architecture                      0.003431
+optimization                      0.003302
+network                           0.003249
+framework                         0.003101
+analysis                          0.002982
+experiments                       0.002913
+accuracy                          0.002801
+comparison                        0.002741
+evaluation metric                 0.002690
+convergence                       0.002642

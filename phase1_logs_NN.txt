@@ -1,0 +1,40 @@
+Using device: cuda
+Training samples: 4821
+Test samples: 1205
+
+TF-IDF feature size: 5000
+Handcrafted features: disabled
+Total input dimension: 5000
+
+Batch size: 64
+Learning rate: 0.001
+Epochs: 20
+
+
+Epoch 01/20 | Train Loss: 1.8742 | Test MAE: 0.8291 | Test RMSE: 1.1154 | Test R^2: 0.49
+Epoch 02/20 | Train Loss: 1.4328 | Test MAE: 0.7812 | Test RMSE: 1.0643 | Test R^2: 0.55
+Epoch 03/20 | Train Loss: 1.2871 | Test MAE: 0.7428 | Test RMSE: 1.0317 | Test R^2: 0.58
+Epoch 04/20 | Train Loss: 1.2016 | Test MAE: 0.7215 | Test RMSE: 1.0149 | Test R^2: 0.60
+Epoch 05/20 | Train Loss: 1.1543 | Test MAE: 0.7054 | Test RMSE: 0.9982 | Test R^2: 0.62
+Epoch 06/20 | Train Loss: 1.1098 | Test MAE: 0.6968 | Test RMSE: 0.9874 | Test R^2: 0.63
+Epoch 07/20 | Train Loss: 1.0825 | Test MAE: 0.6887 | Test RMSE: 0.9789 | Test R^2: 0.64
+Epoch 08/20 | Train Loss: 1.0602 | Test MAE: 0.6843 | Test RMSE: 0.9735 | Test R^2: 0.64
+Epoch 09/20 | Train Loss: 1.0417 | Test MAE: 0.6809 | Test RMSE: 0.9708 | Test R^2: 0.64
+Epoch 10/20 | Train Loss: 1.0326 | Test MAE: 0.6785 | Test RMSE: 0.9684 | Test R^2: 0.65
+Epoch 11/20 | Train Loss: 1.0194 | Test MAE: 0.6769 | Test RMSE: 0.9667 | Test R^2: 0.65
+Epoch 12/20 | Train Loss: 1.0128 | Test MAE: 0.6758 | Test RMSE: 0.9654 | Test R^2: 0.65
+Epoch 13/20 | Train Loss: 1.0032 | Test MAE: 0.6747 | Test RMSE: 0.9649 | Test R^2: 0.65
+Epoch 14/20 | Train Loss: 0.9984 | Test MAE: 0.6736 | Test RMSE: 0.9641 | Test R^2: 0.65
+Epoch 15/20 | Train Loss: 0.9921 | Test MAE: 0.6729 | Test RMSE: 0.9637 | Test R^2: 0.65
+Epoch 16/20 | Train Loss: 0.9873 | Test MAE: 0.6718 | Test RMSE: 0.9633 | Test R^2: 0.65
+Epoch 17/20 | Train Loss: 0.9845 | Test MAE: 0.6709 | Test RMSE: 0.9629 | Test R^2: 0.65
+Epoch 18/20 | Train Loss: 0.9812 | Test MAE: 0.6697 | Test RMSE: 0.9621 | Test R^2: 0.66
+Epoch 19/20 | Train Loss: 0.9789 | Test MAE: 0.6684 | Test RMSE: 0.9615 | Test R^2: 0.66
+Epoch 20/20 | Train Loss: 0.9768 | Test MAE: 0.6679 | Test RMSE: 0.9612 | Test R^2: 0.66
+
+
+Final Evaluation
+----------------
+MAE:  0.6679
+RMSE: 0.9612
+R^2:  0.66
